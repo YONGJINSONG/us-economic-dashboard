@@ -5,9 +5,9 @@
         "y": 100.0073,
         "rsr": 98.2701,
         "rsm": 100.0073,
-        "relative_strength": 0.6647,
+        "relative_strength": NaN,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLC": {
@@ -16,9 +16,9 @@
         "y": 100.4973,
         "rsr": 101.067,
         "rsm": 100.4973,
-        "relative_strength": 1.5679,
+        "relative_strength": NaN,
         "quadrant": "Leading (선도)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLE": {
@@ -27,9 +27,9 @@
         "y": 100.6356,
         "rsr": 99.2469,
         "rsm": 100.6356,
-        "relative_strength": 0.8239,
+        "relative_strength": NaN,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLF": {
@@ -38,9 +38,9 @@
         "y": 100.0177,
         "rsr": 98.185,
         "rsm": 100.0177,
-        "relative_strength": 0.7477,
+        "relative_strength": NaN,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLI": {
@@ -49,9 +49,9 @@
         "y": 99.5906,
         "rsr": 98.5046,
         "rsm": 99.5906,
-        "relative_strength": 2.269,
+        "relative_strength": NaN,
         "quadrant": "Lagging (지연)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLK": {
@@ -60,9 +60,9 @@
         "y": 102.0181,
         "rsr": 101.6188,
         "rsm": 102.0181,
-        "relative_strength": 2.294,
+        "relative_strength": NaN,
         "quadrant": "Leading (선도)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLP": {
@@ -71,9 +71,9 @@
         "y": 98.9275,
         "rsr": 97.7662,
         "rsm": 98.9275,
-        "relative_strength": 1.1873,
+        "relative_strength": NaN,
         "quadrant": "Lagging (지연)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLU": {
@@ -82,9 +82,9 @@
         "y": 99.4169,
         "rsr": 98.2111,
         "rsm": 99.4169,
-        "relative_strength": 0.5829,
+        "relative_strength": NaN,
         "quadrant": "Lagging (지연)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLV": {
@@ -93,9 +93,9 @@
         "y": 99.235,
         "rsr": 98.1627,
         "rsm": 99.235,
-        "relative_strength": 2.4229,
+        "relative_strength": NaN,
         "quadrant": "Lagging (지연)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLY": {
@@ -104,9 +104,9 @@
         "y": 100.0324,
         "rsr": 98.5699,
         "rsm": 100.0324,
-        "relative_strength": 1.5994,
+        "relative_strength": NaN,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     },
     "XLRE": {
@@ -115,9 +115,9 @@
         "y": 99.4212,
         "rsr": 99.3058,
         "rsm": 99.4212,
-        "relative_strength": 0.5979,
+        "relative_strength": NaN,
         "quadrant": "Lagging (지연)",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "calculation_method": "rrg_blog.py"
     }
 }
