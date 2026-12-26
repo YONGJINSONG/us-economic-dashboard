@@ -7,7 +7,7 @@
         "rsm": 100.8841,
         "relative_strength": 0.6692,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLC": {
@@ -18,7 +18,7 @@
         "rsm": 101.3045,
         "relative_strength": 1.5884,
         "quadrant": "Leading (선도)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLE": {
@@ -29,7 +29,7 @@
         "rsm": 101.3334,
         "relative_strength": 0.8354,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLF": {
@@ -40,7 +40,7 @@
         "rsm": 101.3754,
         "relative_strength": 0.755,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLI": {
@@ -51,7 +51,7 @@
         "rsm": 100.7765,
         "relative_strength": 2.2832,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLK": {
@@ -62,18 +62,7 @@
         "rsm": 100.9578,
         "relative_strength": 2.2549,
         "quadrant": "Leading (선도)",
-        "date": "2026-12-25",
-        "calculation_method": "rrg_blog.py"
-    },
-    "XLP": {
-        "name": "Consumer Staples",
-        "x": 98.788,
-        "y": 100.2853,
-        "rsr": 98.788,
-        "rsm": 100.2853,
-        "relative_strength": 1.1978,
-        "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLU": {
@@ -84,7 +73,7 @@
         "rsm": 100.6795,
         "relative_strength": 0.5879,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLV": {
@@ -95,7 +84,7 @@
         "rsm": 100.2471,
         "relative_strength": 2.4422,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLY": {
@@ -106,7 +95,7 @@
         "rsm": 100.6887,
         "relative_strength": 1.6015,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     },
     "XLRE": {
@@ -117,7 +106,7 @@
         "rsm": 100.1065,
         "relative_strength": 0.6079,
         "quadrant": "Improving (개선)",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "calculation_method": "rrg_blog.py"
     }
 }
